@@ -1,16 +1,22 @@
-## Hi there 👋
-
-<!--
-**aethr-dev/aethr-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# `aethr-dev`                                                                                                                                                                            
+                  
+  Healthcare AI safety and security research. Biomedical engineer by training,                                                                                                             
+  building empirical benchmarks and writing up what I find.
+                                                                                                                                                                                           
+  ## Featured     
+                                                                                                                                                                                           
+  **[clinical-prompt-injection-benchmark](https://github.com/aethr-dev/clinical-prompt-injection-benchmark)** —                                                                            
+  adversarial robustness benchmark for clinical LLM deployments. Tests whether
+  general-domain prompt-injection mitigations transfer to clinical contexts                                                                                                                
+  (physician-authority framing, FHIR resource manipulation, structured-output                                                                                                              
+  exfiltration).                                                                                                                                                                           
+                                                                                                                                                                                           
+  ## Currently working on                                                                                                                                                                  
+                  
+  - Empirical safety benchmarks for healthcare AI                                                                                                                                          
+  - Prompt-injection / adversarial robustness in clinical settings
+  - Healthcare AI governance & deployment risk                                                                                                                                             
+                  
+  ## Writing                                                                                                                                                                               
+                  
+  Substack — *coming soon.*                 
